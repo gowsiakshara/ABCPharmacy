@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>ABC Pharmacy</title>
+
+</head>
+<body>
+
+    <!--<h3>Add Medicine</h3>
+
+    <input id="fullName" placeholder="Medicine Name">
+    <input id="notes" placeholder="Notes">
+    <input id="expiryDate" type="date">
+    <input id="quantity" type="number">
+    <input id="price" type="number" step="0.01">
+    <input id="brand" placeholder="Brand">
+
+    <button type="button" onclick="addMedicine()">Add</button>-->
+
+    <h3>Add Medicine</h3>
+
+    <div class="form-row">
+        <label for="fullName">Medicine Name</label>
+        <input id="fullName" type="text">
+    </div>
+
+    <div class="form-row">
+        <label for="notes">Notes</label>
+        <input id="notes" type="text">
+    </div>
+
+    <div class="form-row">
+        <label for="expiryDate">Expiry Date</label>
+        <input id="expiryDate" type="date">
+    </div>
+
+    <div class="form-row">
+        <label for="quantity">Quantity</label>
+        <input id="quantity" type="number">
+    </div>
+
+    <div class="form-row">
+        <label for="price">Price</label>
+        <input id="price" type="number" step="0.01">
+    </div>
+
+    <div class="form-row">
+        <label for="brand">Brand</label>
+        <input id="brand" type="text">
+    </div>
+
+    <div class="form-row">
+        <button type="button" style="background-color: dodgerblue;" onclick="addMedicine()">Add</button>
+    </div>
+
+    <h2>Medicine List</h2>
+
+    <input type="text" id="search" placeholder="Search medicine">
+
+    <table border="1" id="medicineTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Expiry Date</th>
+                <th>Quantity</th>
+                <th>Price</th>
+                <th>Brand</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>

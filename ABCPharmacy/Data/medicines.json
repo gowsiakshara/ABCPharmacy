@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Amoxicillin 250mg",
+    "Notes": "Antibiotic",
+    "ExpiryDate": "2026-05-14T00:00:00",
+    "Quantity": 5,
+    "Price": 42.75,
+    "Brand": "MediCare"
+  },
+  {
+    "Id": 2,
+    "FullName": "Azithromycin 500mg",
+    "Notes": "Used for bacterial infections",
+    "ExpiryDate": "2026-08-01T00:00:00",
+    "Quantity": 20,
+    "Price": 55.25,
+    "Brand": "MediPlus"
+  },
+  {
+    "Id": 3,
+    "FullName": "Vitamin C 500mg",
+    "Notes": "Dietary supplement",
+    "ExpiryDate": "2026-09-17T00:00:00",
+    "Quantity": 45,
+    "Price": 43.25,
+    "Brand": "NutriLife"
+  },
+  {
+    "Id": 4,
+    "FullName": "Ibuprofen 400mg",
+    "Notes": "Pain and inflammation relief",
+    "ExpiryDate": "2026-06-18T00:00:00",
+    "Quantity": 5,
+    "Price": 33.86,
+    "Brand": "HealWell"
+  }
+]
